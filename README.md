@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hey, I'm Onur 👋
 
-<!--
-**zyrocossol11/zyrocossol11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build things with Python and Web technologies.
 
-Here are some ideas to get you started:
+Langs:
+- Python
+- HTML / CSS / JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Open to freelance requests.
+
+
+📫 Reach me:
